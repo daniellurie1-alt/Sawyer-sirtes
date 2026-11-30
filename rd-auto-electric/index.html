@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="robots" content="noindex, nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>R &amp; D Auto Electric · San Francisco</title>
-<meta name="description" content="R &amp; D Auto Electric, San Francisco. Auto electrical diagnostics, computer problems, diesel engines and preventive maintenance in Richmond since 2000. Se habla español.">
+<title>R &amp; D Auto Electric · Richmond</title>
+<meta name="description" content="R &amp; D Auto Electric, Richmond. Auto electrical diagnostics, computer problems, diesel engines and preventive maintenance in Richmond since 2000. Se habla español.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
   :root { --bg: #121212; --card: #1c1c1c; --ink: #f4ede1; --muted: #b9b1a4; --line: #2c2c2c;
-          --accent: #f97316; --soft: #fdba74; --gold: #fde047; --display: Anton, Impact, sans-serif; }
+          --accent: #f97316; --soft: #fdba74; --gold: #fde047; --display: "Roboto Slab", Georgia, serif; --on: #ffffff; }
   * { box-sizing: border-box; }
   html { scroll-behavior: smooth; }
   body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.6 Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif; -webkit-font-smoothing: antialiased; }
@@ -22,13 +22,13 @@
   .top .wrap { display: flex; align-items: center; justify-content: space-between; height: 64px; gap: 12px; }
   .logo { text-decoration: none; display: flex; align-items: center; gap: 10px; min-width: 0; }
   .logo-img { width: 40px; height: 40px; border-radius: 10px; object-fit: cover; border: 1px solid var(--line); }
-  .logo b { font-family: var(--display); font-size: 25px; font-weight: 400; color: var(--accent); white-space: nowrap; letter-spacing: .01em; }
+  .logo b { font-family: var(--display); font-size: 25px; font-weight: 800; color: var(--accent); white-space: nowrap; letter-spacing: .01em; }
   .logo span { font-size: 11px; letter-spacing: .18em; text-transform: uppercase; color: var(--muted); font-weight: 600; white-space: nowrap; }
   .book-sm { text-decoration: none; font-weight: 700; font-size: 14px; background: var(--accent); color: #fff; padding: 9px 16px; border-radius: 999px; white-space: nowrap; }
   .hero { padding: 56px 0; }
   .hero-grid { display: grid; grid-template-columns: 1.1fr 1fr; gap: 44px; align-items: center; }
   .eyebrow { color: var(--gold); font-weight: 600; letter-spacing: .16em; text-transform: uppercase; font-size: 12.5px; margin: 0 0 14px; }
-  h1 { font-family: var(--display); font-weight: 400; font-size: clamp(44px, 8.5vw, 84px); line-height: 1; margin: 0; color: var(--accent); }
+  h1 { font-family: var(--display); font-weight: 800; font-size: clamp(44px, 8.5vw, 84px); line-height: 1; margin: 0; color: var(--accent); }
   .tag { font-size: clamp(17px, 2.3vw, 20px); color: var(--muted); max-width: 540px; margin: 20px 0 24px; }
   .rating { display: inline-flex; align-items: center; gap: 10px; background: var(--card); border: 1px solid var(--line); border-radius: 999px; padding: 8px 16px; font-weight: 600; margin-bottom: 24px; }
   .stars { color: var(--gold); letter-spacing: 2px; }
@@ -45,15 +45,15 @@
   .chip b { font-size: 19px; }
   .today-card { background: var(--card); border: 1px solid var(--line); border-radius: 24px; padding: 30px; box-shadow: 0 20px 50px -30px rgba(0,0,0,.25); }
   .today-card .lbl { color: var(--gold); font-weight: 600; letter-spacing: .14em; text-transform: uppercase; font-size: 12px; margin: 0 0 6px; }
-  .today-card .big { font-family: var(--display); font-size: 36px; font-weight: 400; color: var(--accent); margin: 0 0 18px; }
+  .today-card .big { font-family: var(--display); font-size: 36px; font-weight: 800; color: var(--accent); margin: 0 0 18px; }
   .today-card .addr2 { margin: 0 0 2px; font-weight: 600; }
   .today-card .sub { margin: 0; color: var(--muted); }
   section { padding: 56px 0; border-top: 1px solid var(--line); }
-  h2 { font-family: var(--display); font-weight: 400; color: var(--accent); font-size: clamp(30px, 5vw, 42px); margin: 0 0 8px; }
+  h2 { font-family: var(--display); font-weight: 800; color: var(--accent); font-size: clamp(30px, 5vw, 42px); margin: 0 0 8px; }
   .lead { color: var(--muted); margin: 0 0 26px; }
   .menus { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 18px; }
   .menu { background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 24px 26px; }
-  .menu h3 { font-family: var(--display); font-weight: 400; font-size: 24px; color: var(--accent); margin: 0 0 12px; }
+  .menu h3 { font-family: var(--display); font-weight: 800; font-size: 24px; color: var(--accent); margin: 0 0 12px; }
   .item { display: flex; justify-content: space-between; gap: 16px; padding: 11px 0; border-bottom: 1px dashed var(--line); }
   .item:last-child { border-bottom: 0; }
   .item b { font-weight: 600; }
@@ -93,9 +93,39 @@
     .callbar { display: flex; }
     .logo span { display: none; }
   }
+
+  .top .wrap { justify-content: center; position: relative; height: 72px; }
+  .book-sm { position: absolute; right: 20px; border-radius: 0; text-transform: uppercase; letter-spacing: .12em; font-size: 12px; }
+  .logo span { display: none; }
+  .hero.ed { text-align: center; padding: 72px 0 0; }
+  .hero.ed .tag { margin: 22px auto 28px; max-width: 640px; }
+  .hero.ed h1 { font-size: clamp(46px, 8.5vw, 96px); }
+  .hero.ed .ctas { justify-content: center; }
+  .btn { border-radius: 0; text-transform: uppercase; letter-spacing: .12em; font-size: 13px; }
+  .bar { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid var(--ink); border-bottom: 1px solid var(--ink); margin-top: 56px; }
+  .bar div { padding: 18px 16px; display: grid; gap: 2px; }
+  .bar div + div { border-left: 1px solid var(--line); }
+  .bar span { font-size: 11px; letter-spacing: .18em; text-transform: uppercase; color: var(--muted); font-weight: 600; }
+  .bar b { font-weight: 600; }
+  .wide { height: 460px; border-radius: 0; margin-top: 40px; }
+  section { border-top: 0; }
+  section > .wrap > h2, .about h2 { text-align: center; }
+  section > .wrap > h2::after { content: ""; display: block; width: 48px; height: 2px; background: var(--gold); margin: 14px auto 0; }
+  section > .wrap > .lead { text-align: center; }
+  .menu { background: none; border: 0; border-radius: 0; padding: 0; }
+  .menu h3 { font-size: 15px; font-family: Inter, sans-serif; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; color: var(--muted); border-bottom: 1px solid var(--ink); padding-bottom: 10px; }
+  .item { border-bottom: 1px dotted var(--muted); }
+  .about { grid-template-columns: 1fr; max-width: 760px; margin: 0 auto; text-align: center; }
+  .facts { grid-template-columns: repeat(3, 1fr); }
+  .facts div { border: 0; border-top: 2px solid var(--accent); border-radius: 0; background: none; text-align: center; }
+  blockquote { background: none; border: 0; border-top: 1px solid var(--line); border-radius: 0; text-align: center; font-family: var(--display); }
+  .gallery .ph, .ph { border-radius: 0; }
+  @media (max-width: 860px) { .bar { grid-template-columns: 1fr; } .bar div + div { border-left: 0; border-top: 1px solid var(--line); } .wide { height: 260px; }
+    .facts { grid-template-columns: 1fr; } .top .wrap { justify-content: space-between; } .book-sm { position: static; } }
+
 </style>
 </head>
-<body>
+<body class="L-editorial">
 <div class="preview">Preview made for R &amp; D Auto Electric — not live yet</div>
 <header class="top">
   <div class="wrap">
@@ -104,21 +134,7 @@
   </div>
 </header>
 <main>
-  <div class="hero">
-    <div class="wrap hero-grid">
-      <div>
-        <p class="eyebrow">Richmond</p>
-        <h1>R &amp; D Auto Electric</h1>
-        <p class="tag">Auto electrical diagnostics, computer problems, diesel engines and preventive maintenance in Richmond since 2000. Se habla español.</p>
-        
-        <div class="ctas">
-          <a class="btn primary" href="tel:+15102370857">Call (510) 237-0857</a>
-          <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=R+%26+D+Auto+Electric+110+S+23rd+St+Unit+A+%26+B+Richmond+CA+94804" target="_blank" rel="noopener">Get directions</a>
-        </div>
-      </div>
-      <div class="hero-photo"><figure class="ph "><img src="images/card.jpg" alt="R &amp; D Auto Electric" loading="lazy"></figure><div class="chip"><span id="todayLbl">Open today</span><b id="todayHours"></b></div></div>
-    </div>
-  </div>
+  <div class="hero ed"><div class="wrap"><p class="eyebrow">Richmond</p><h1>R &amp; D Auto Electric</h1><p class="tag">Auto electrical diagnostics, computer problems, diesel engines and preventive maintenance in Richmond since 2000. Se habla español.</p><div class="ctas"><a class="btn primary" href="tel:+15102370857">Call (510) 237-0857</a><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=R+%26+D+Auto+Electric+110+S+23rd+St+Unit+A+%26+B+Richmond+CA+94804" target="_blank" rel="noopener">Get directions</a></div><div class="bar"><div><span id="todayLbl">Open today</span><b id="todayHours"></b></div><div><span>Where</span><b>110 S 23rd St, Unit A &amp; B, Richmond, CA 94804</b></div><div><span>Call</span><b>(510) 237-0857</b></div></div></div></div>
   <section id="services">
     <div class="wrap">
       <h2>Services</h2>
@@ -147,7 +163,7 @@
 </main>
 <footer>
   <div class="wrap">
-    <span>© R &amp; D Auto Electric · San Francisco</span>
+    <span>© R &amp; D Auto Electric · Richmond</span>
     <span>(510) 237-0857 · abcorene@live.com</span>
   </div>
 </footer>
